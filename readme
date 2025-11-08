@@ -1,0 +1,38 @@
+Vibe Commerce - Shopping Cart Assignment
+A simple full-stack shopping cart app for internship assignment.
+
+Tech Stack
+React (frontend)
+
+Node.js + Express (backend)
+
+MongoDB (database)
+
+Features
+Browse products and add to cart
+
+View/update/delete cart items
+
+Checkout and get mock receipt
+
+Responsive design
+
+Setup
+Clone repo, install dependencies with npm install in /backend and /frontend
+
+Create /backend/.env with your MongoDB URI (local or Atlas)
+
+Start backend:
+npm run dev in /backend
+
+Start frontend:
+npm start in /frontend
+
+Visit:
+http://localhost:3000
+
+## Screenshots
+
+![Shop Page](./shop.png)
+![Cart Page](./cart.png)
+![Receipt Modal](./receipt.png)

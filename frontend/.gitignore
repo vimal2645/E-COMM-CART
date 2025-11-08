@@ -1,0 +1,21 @@
+# node modules
+node_modules/
+
+# logs
+logs
+*.log
+
+# dotenv environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build output (for frontend)
+build/
+dist/
+
+# editor folders
+.vscode/
+.idea/
